@@ -1,0 +1,5 @@
+# Creando una función en python
+def saludar(): # Sin parametros
+    print("Hola, buenos días Jaramillo") # Bloque de intrucciones
+#Llamar o invocar a la funciones 
+saludar()

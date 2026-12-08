@@ -1,0 +1,7 @@
+# Definimos un conjunto de numeros
+numeros={1,2,3,4,5}
+# Solicitamos un numero para agregar al conjunto
+numero=int(input("Ingresa un numnero para agregar al conjunto"))
+# Agregar el nuevo elemento al conjunto
+numeros.add(numero)
+ 
